@@ -1,13 +1,13 @@
 name: Watchdog
 
 on:
-  schedule:
-    - cron: '*/3 * * * *'
-    - cron: '*/5 * * * *'
-    - cron: '*/7 * * * *'
-    - cron: '*/9 * * * *'
-    - cron: '*/11 * * * *'
-    - cron: '*/13 * * * *'
+  # schedule disabled 2026-12-07 (user requested all SaveContentAtlas/RononBot crons off)
+  # - cron: '*/3 * * * *'
+  # - cron: '*/5 * * * *'
+  # - cron: '*/7 * * * *'
+  # - cron: '*/9 * * * *'
+  # - cron: '*/11 * * * *'
+  # - cron: '*/13 * * * *'
   workflow_dispatch:
 
 jobs:
